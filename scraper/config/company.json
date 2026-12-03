@@ -1,0 +1,16 @@
+{
+  "id": "46325701",
+  "company": "DGD CONTACT S.R.L.",
+  "status": "activ",
+  "location": [
+    "Focșani"
+  ],
+  "website": [
+    "https://dgdcontact.ro"
+  ],
+  "career": [
+    "https://dgdcontact.ro/cariere/"
+  ],
+  "scraperFile": "https://github.com/peviitor-scrapers/dgd-contact-srl-python-scraper/actions/workflows/job-seeker-ro-spider.yml",
+  "brand": "DGD Contact"
+}
